@@ -1,0 +1,3 @@
+metric,flagged_groups_count,flagged_final_groups,observed_breaches,expected_breaches,point_estimate,ci_low_95,ci_high_95,pct_of_all_p3_p4_breaches,caveat_and_scope
+excess_breaches_in_flagged_final_groups,14.0,"Group 12, Group 66, Group 76, Group 37, Group 54, Group 20, Group 29, Group 48, Group 10, Group 57, Group 72, Group 31, Group 65, Group 25",1688,1225.23,462.8,405.8,520.8,9.92,if these groups matched the peer benchmark for their ticket mix; association not cause; likely an overestimate because the groups are selected for looking worst
+moderate_breaches_with_1plus_reassignments_descriptive,,All P3 (3 - Moderate) incidents,3369,,72.48,,,72.19,Descriptive statistic only: share (%) of all 3 - Moderate breaches occurring in tickets with 1+ reassignments

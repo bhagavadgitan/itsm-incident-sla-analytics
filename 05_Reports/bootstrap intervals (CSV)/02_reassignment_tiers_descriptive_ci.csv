@@ -1,0 +1,5 @@
+reassignment_tier,tickets,breaches,obs_rate_pct,rate_ci_low_95_pct,rate_ci_high_95_pct,rate_ratio_vs_0_reass,ratio_ci_low_95,ratio_ci_high_95,interpretation
+0 reassignments (baseline),11198,1287,11.49,10.93,12.11,1.0,0.93,1.08,Descriptive association only (not causal)
+1 reassignment,4689,1392,29.69,28.45,31.01,2.58,2.42,2.77,Descriptive association only (not causal)
+2+ reassignments,3453,1988,57.57,55.92,59.22,5.01,4.72,5.33,Descriptive association only (not causal)
+Any reassignment (1+),8142,3380,41.51,40.47,42.59,3.61,3.4,3.83,Descriptive association only (not causal)
