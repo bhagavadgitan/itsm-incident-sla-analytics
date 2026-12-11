@@ -1,3 +1,2 @@
-
 *.sql linguist-vendored
 *.py linguist-detectable=true
