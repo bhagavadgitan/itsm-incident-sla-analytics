@@ -350,8 +350,8 @@ Enterprise_ITSM_Incident_Analytics/
 
 ## 15. License, acknowledgements and contact
 
-- **Data:** Incident Management Process Enriched Event Log, UCI Machine Learning Repository, licensed **CC BY 4.0**. Please credit the original donors via the dataset page.
+- **Data:** Incident Management Process Enriched Event Log, UCI Machine Learning Repository, licensed **CC BY 4.0**. 
 - **Code and documentation:** *TODO: choose a license (for example MIT) and add a `LICENSE` file.*
-- **Author:** *TODO: your name, LinkedIn and GitHub links.*
+- **Author:** *Bhagavadgitan B*
 
 *This is an independent portfolio project built on public data. It is not affiliated with, and does not use data from, any telecommunications operator.*
